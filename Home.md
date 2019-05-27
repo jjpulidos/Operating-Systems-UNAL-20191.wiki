@@ -19,6 +19,12 @@ Fedora es una marca comercial de Red Hat, Inc. La solicitud de marca registrada 
 
 Fedora es un verdadero innovador. Fue la primera distribución importante en utilizar Wayland como protocolo de servidor de pantalla predeterminado. También fue el primero en usar systemd como sistema de inicio predeterminado.
 
+## Requisitos para la instalación
+
+* Procesador de al menos 1GHz (preferiblemente 2 GHz)
+* 2 GB de memoria RAM
+* 15 GB de memoria en disco
+* Una unidad extraible y booteable (USB o DVD)
 
 ## Fortalezas
 
