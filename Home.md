@@ -26,6 +26,26 @@ Fedora es un verdadero innovador. Fue la primera distribución importante en uti
 * 15 GB de memoria en disco
 * Una unidad extraible y booteable (USB o DVD)
 
+## Proceso de instalación (vBox)
+
+Primero se deberá descargar el archivo ISO que contiene la imagen de la distribución. Esto puede hacerse en [la página oficial del proyecto](https://getfedora.org/).
+
+![Página de descarga](https://imgur.com/sxbOYrW)
+
+Se crea una maquina virtual en Virtual Box, capaz de soportar el sistema, y se asocia con el ISO que hemos descargado. Al iniciar la maquina podremos ver una pantalla como la siguiente:
+
+![](https://imgur.com/OmzQOKV)
+
+Elegimos la primera opción. Esto nos llevará al escritorio. En el menú de actividades podremos seleccionar "Instalar Fedora en este disco duro". Daremos nuestra confirmación en una pantalla como la siguiente:
+
+![](https://imgur.com/OmzQOKV)
+
+Podremos escoger el idioma con el que se desarrollará la instalación y se configurará el sistema:
+
+![](https://imgur.com/4eHHP6v)
+
+
+
 ## Fortalezas
 
 La actualización del kernel de Fedora es más frecuente (2 veces al año), por lo que usted obtiene la última tecnología con la que trabajar. El entorno de escritorio Fedora GNOME es súper fácil de navegar y cada vez se mantiene una nueva versión de fedora con una versión de gnome, GNOME está desarrollado como parte del Proyecto GNU, por lo que puede resultar atractivo para aquellos que quieran llamar al sistema operativo Linux GNU/Linux.. 
