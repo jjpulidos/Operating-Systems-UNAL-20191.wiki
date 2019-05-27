@@ -30,21 +30,47 @@ Fedora es un verdadero innovador. Fue la primera distribución importante en uti
 
 Primero se deberá descargar el archivo ISO que contiene la imagen de la distribución. Esto puede hacerse en [la página oficial del proyecto](https://getfedora.org/).
 
-![Página de descarga](https://imgur.com/sxbOYrW)
+![Página de descarga](captures/getfedora.png)
 
 Se crea una maquina virtual en Virtual Box, capaz de soportar el sistema, y se asocia con el ISO que hemos descargado. Al iniciar la maquina podremos ver una pantalla como la siguiente:
 
-![](https://imgur.com/OmzQOKV)
+![](captures/install-fedora-30-11.png)
 
 Elegimos la primera opción. Esto nos llevará al escritorio. En el menú de actividades podremos seleccionar "Instalar Fedora en este disco duro". Daremos nuestra confirmación en una pantalla como la siguiente:
 
-![](https://imgur.com/OmzQOKV)
+![](captures/install-fedora-30-12.png)
 
 Podremos escoger el idioma con el que se desarrollará la instalación y se configurará el sistema:
 
-![](https://imgur.com/4eHHP6v)
+![](captures/install-fedora-30-13.png)
 
+Seremos recibidos por la siguiente ventana, en la que podemos comprobar la fecha y hora, idioma para el layout del teclado y el destino en disco de la instalación. Tendremos que especificar este último aspecto de manera explicita antes de continuar.
 
+![](captures/install-fedora-30-14.png)
+
+En la siguiente ventana podemos seleccionar la forma en la que las particiones del sistemas serán ubicadas. Al ser una instalación para Virtual Box, podemos seleccionar la opción de "Configuración Automatica".
+
+![](captures/install-fedora-30-15.png)
+
+De esta manera se puede ver que se ha activado la opción para iniciar la instalación ahora que se ha seleccionado el destino:
+
+![](captures/install-fedora-30-16.png)
+
+El instalador empezará a realizar su tarea, lo que se verá de la siguiente manera:
+
+![](captures/install-fedora-30-17.png)
+
+Al finalizar la instalación podemos proceder a crear nuestro usuario en el computador. El mismo le dará el nombre al directorio /home/ y no podrá ser cambiado
+
+![](captures/install-fedora-30-18.png)
+
+Luego podremos seleccionar nuestra contaseña.
+
+![](captures/install-fedora-30-19.png)
+
+Y así finaliza la instalación del SO en una maquina virtual:
+
+![](captures/install-fedora-30-20.png)
 
 ## Fortalezas
 
