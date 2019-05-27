@@ -63,3 +63,8 @@ Ultima version de Red hat antes de Dividirse:
 
 ![](https://i.imgur.com/N7Fl4Fo.png)
 
+## Gestor de paquetes
+
+DNF o dandified yum es el gestor de paquetes de Fedora. Se caracteriza por ser un gestor que usa el formato RPM, en contraste con el formato dpkg usado por Debian y sus derivados como Ubuntu. La última versión estable de DNF a la fecha es la 4.0.9.1. Ha sido el gestor de packetes por defecto en Fedora desde la versión 22 de la distribución, reeplazando a yum.
+
+DNF tiene las capacidades usuales de un gestor de paquetes, tales como instalación, remoción y actualización de software, en forma de paquetes en el formato RPM. También permite la configuaración de actualizaciones automáticas, las actualizaciones conjuntas en varias maquinas, permite instalar o remover soporte para diferentes lenguajes (naturales) y expone una API para el lenguaje de programación Python.
